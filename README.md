@@ -17,7 +17,7 @@ Play it: open `index.html` in any browser. It's one file with no install, and it
 | **3 modes** | **Classic** (endless, auto-saved), **Blitz** (90 s, merges add time), **Daily** (seeded board, same for everyone each day) |
 | **Badges** | 9 achievements (Ignition, Nova, Nebula, Starforged, Unstoppable, Mega merge, Fever pitch, Wild card, Speed demon) |
 | **Juice** | Particle bursts, shockwave rings, screen shake on big merges, floating score pop-ups, hype banners ("Comet!", "Triple!", "FEVER ×2"), live nebula background |
-| **Sound** | Generated in the browser (no audio files). Merge notes rise in pitch with tile size and combo. Mute button included. Phones also vibrate |
+| **Music & sound** | Built-in generated cosmic synth-pop that picks up when you reach 128 and during Fever. Merge notes rise in pitch with tile size and combo. Separate music and effects buttons. Phones also vibrate. Replace any sound with your own file (shopping list in `audio/README.md`) |
 
 ## Roadmap (next ideas)
 
