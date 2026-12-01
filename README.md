@@ -30,6 +30,7 @@ Once the game is hosted on a web address (for example GitHub Pages: repo **Setti
 - v1: star ladder, combos, Fever, Wild tiles, power-ups, Classic / Blitz / Daily, badges, juice
 - v1.1: generated music that speeds up during Fever, separate music and effects buttons, custom audio file slots
 - v1.2: Galaxy 5×5 and Pocket 3×3 boards, daily missions, 5 unlockable themes, 3 new badges, installable app (PWA, offline)
+- v1.3: real music (menu, game, Fever) and 8 sound effects, trimmed and balanced; fixed the "New best!" tag showing on every game over
 
 ## Roadmap (next ideas)
 

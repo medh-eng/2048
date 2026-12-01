@@ -1,5 +1,7 @@
 # Nova Rush audio files
 
+**Status (1 Dec 2026):** in the game: music-menu, music-game, music-fever, merge, big-merge, blast, fever, badge, win, game-over, click. All were trimmed so they start instantly, long tails were cut with a short fade (merge 0.6 s, badge 1.4 s, win 5.9 s), effects were levelled to the same loudness (merge was very quiet), and the music was loudness-matched and re-encoded at 128 kbps (half the size). Still missing (built-in sound plays instead): swipe, bump, power-up, swap, rewind, tick.
+
 Put the files in this folder with **exactly these names**. The game picks up each file it finds. Anything missing falls back to the built-in sound, so you can add them one at a time.
 
 Format: **.mp3**, 44.1 kHz. Trim the silence at the start of each sound effect. Write down the Pixabay page link for every file you use (in the "Source" column) so you have a licence record.
