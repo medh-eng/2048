@@ -14,22 +14,34 @@ Play it: open `index.html` in any browser. It's one file with no install, and it
 | **Wild star tiles** | A rare rainbow tile that fuses with *any* tile and doubles it |
 | **Power-ups** | **Blast** removes a tile, **Swap** trades two tiles, **Rewind** undoes a move. You earn them by reaching new tiers (128+), triggering Fever, or pulling off a Mega merge (4 fusions in one move) |
 | **Second chance** | When the board locks, the run doesn't end straight away: you can still use a power-up to get out |
-| **3 modes** | **Classic** (endless, auto-saved), **Blitz** (90 s, merges add time), **Daily** (seeded board, same for everyone each day) |
-| **Badges** | 9 achievements (Ignition, Nova, Nebula, Starforged, Unstoppable, Mega merge, Fever pitch, Wild card, Speed demon) |
+| **5 modes** | **Classic** 4×4 (endless), **Galaxy** 5×5 (endless, big chains), **Pocket** 3×3 (endless, hard), **Blitz** (90 s, merges add time), **Daily** (seeded board, same for everyone each day). Endless runs auto-save |
+| **Daily missions** | 3 new goals every day (e.g. "Forge a Pulsar", "Ignite Fever 3 times", "Score 1,500 in Blitz"), the same for everyone. Each one finished gives a power-up. Progress shows in the menu and under the logo |
+| **Themes** | 5 tile colour sets: **Cosmic** (default), **Diwali** (earn 3 badges), **Ocean** (finish 3 missions), **Arcade** (earn 6 badges, square pixel-style tiles), **Aurora** (forge the 2048 Star) |
+| **Badges** | 12 achievements (Ignition, Nova, Nebula, Starforged, Unstoppable, Mega merge, Fever pitch, Wild card, Speed demon, Big Bang, Pocket rocket, Mission ace) |
 | **Juice** | Particle bursts, shockwave rings, screen shake on big merges, floating score pop-ups, hype banners ("Comet!", "Triple!", "FEVER ×2"), live nebula background |
 | **Music & sound** | Built-in generated cosmic synth-pop that picks up when you reach 128 and during Fever. Merge notes rise in pitch with tile size and combo. Separate music and effects buttons. Phones also vibrate. Replace any sound with your own file (shopping list in `audio/README.md`) |
 
+## Install on a phone
+
+Once the game is hosted on a web address (for example GitHub Pages: repo **Settings → Pages → Deploy from branch `main`**), open it in Chrome on Android and choose **Add to Home screen** / **Install app**. It opens full-screen with its own icon and keeps working offline. On iPhone use Safari → Share → **Add to Home Screen**.
+
+## Done so far
+
+- v1: star ladder, combos, Fever, Wild tiles, power-ups, Classic / Blitz / Daily, badges, juice
+- v1.1: generated music that speeds up during Fever, separate music and effects buttons, custom audio file slots
+- v1.2: Galaxy 5×5 and Pocket 3×3 boards, daily missions, 5 unlockable themes, 3 new badges, installable app (PWA, offline)
+
 ## Roadmap (next ideas)
 
-1. **5×5 "Galaxy" board** and a 3×3 "Pocket" hard mode
-2. **Themes / skins**: unlock new tile sets (Indian festival colours, ocean, retro arcade) with badges
-3. **Missions**: daily goals such as "Make 3 Comets" or "Trigger Fever twice"
-4. **Leaderboard** for the Daily board (needs a small backend)
-5. **Android app**: wrap the page with Capacitor and publish under Medhaneeka Games
-6. **Music track** that speeds up during Fever
+1. **Leaderboard** for the Daily board (needs a small backend)
+2. **Android app on Play Store**: wrap the page with Capacitor (or a Trusted Web Activity) and publish under Medhaneeka Games
+3. **Stats screen**: total merges, highest tile per mode, Fever count, streak of days played
+4. **Daily streak rewards**: play several days in a row for bonus power-ups
+5. **More themes**: Holi, monsoon, cricket night
 
 ## Tech
 
 - Plain HTML + CSS + JavaScript in one file (`index.html`)
 - Tiles are DOM elements animated with CSS transforms. Background and particles are drawn on canvas
-- Progress, best scores, badges and the Classic save live in the browser's localStorage
+- Progress, best scores, badges, missions, theme choice and the endless-run save live in the browser's localStorage
+- `manifest.webmanifest`, `sw.js` and the icons make it installable and playable offline
