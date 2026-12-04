@@ -14,7 +14,9 @@ Play it: open `index.html` in any browser. It's one file with no install, and it
 | **Wild star tiles** | A rare rainbow tile that fuses with *any* tile and doubles it |
 | **Power-ups** | **Blast** removes a tile, **Swap** trades two tiles, **Rewind** undoes a move. You earn them by reaching new tiers (128+), triggering Fever, or pulling off a Mega merge (4 fusions in one move) |
 | **Second chance** | When the board locks, the run doesn't end straight away: you can still use a power-up to get out |
-| **5 modes** | **Classic** 4×4 (endless), **Galaxy** 5×5 (endless, big chains), **Pocket** 3×3 (endless, hard), **Blitz** (90 s, merges add time), **Daily** (seeded board, same for everyone each day). Endless runs auto-save |
+| **6 modes** | **Classic** 4×4 (endless), **Galaxy** 5×5 (endless, big chains), **Pocket** 3×3 (endless, hard), **Blitz** (90 s, merges add time), **Daily** (seeded board, same for everyone each day), **Weekly** (special rule each week). Endless runs auto-save |
+| **Weekly challenge** | A 6th mode with a new rule every Monday, rotating: **Fours only**, **Wild week**, **No Rewind**, **Fever rush**, **Head start**. Its own best score for the week |
+| **Share card** | On the end screen, **Share card** makes a picture of your final board, score and highest tile, and opens the phone's share menu (WhatsApp, Instagram…). On a computer it saves the picture |
 | **Daily missions** | 3 new goals every day (e.g. "Forge a Pulsar", "Ignite Fever 3 times", "Score 1,500 in Blitz"), the same for everyone. Each one finished gives a power-up. Progress shows in the menu and under the logo |
 | **Daily streak** | Play one run a day to build a streak. Each day in a row gives bonus power-ups on a 7-day track (+1, +1, +2, +2, +2, +3, +3), and day 7 also starts you with half a Fever meter. Miss a day and it starts again. Shown at the top of the menu |
 | **Stats** | A Stats screen in the menu: runs, days played, current and best streak, total merges and moves, Fevers, power-ups used, Wild fusions, best combo, missions, badges, highest tile, and best score and highest tile for each mode |
@@ -34,14 +36,14 @@ Once the game is hosted on a web address (for example GitHub Pages: repo **Setti
 - v1.2: Galaxy 5×5 and Pocket 3×3 boards, daily missions, 5 unlockable themes, 3 new badges, installable app (PWA, offline)
 - v1.3: real music (menu, game, Fever) and 8 sound effects, trimmed and balanced; fixed the "New best!" tag showing on every game over
 - v1.4: Stats screen, daily streak rewards, 3 new themes (Holi, Monsoon, Cricket Night), Seven skies badge
+- v1.5: Weekly challenge mode, Share card picture
 
 ## Roadmap (next ideas)
 
 1. **Leaderboard** for the Daily board (needs a small backend)
 2. **Android app on Play Store**: wrap the page with Capacitor (or a Trusted Web Activity) and publish under Medhaneeka Games
-3. **Share card**: a picture of your end-of-run board and score to post on WhatsApp / Instagram
-4. **Weekly challenge**: one special rule each week (e.g. no Rewind, only 4s spawn, double Wilds)
-5. **Last 6 sound files** (swipe, bump, power-up, swap, rewind, tick): see `audio/README.md`
+3. **Google Play release**: package name `com.medhaneeka.novarush`, see the publishing guide
+4. **Last 6 sound files** (swipe, bump, power-up, swap, rewind, tick): see `audio/README.md`
 
 ## Tech
 
