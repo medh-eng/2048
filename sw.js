@@ -1,5 +1,5 @@
 // Nova Rush offline support: network first (so updates arrive), cached copy when offline.
-const CACHE = 'novarush-v3';
+const CACHE = 'novarush-v4';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

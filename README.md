@@ -16,8 +16,10 @@ Play it: open `index.html` in any browser. It's one file with no install, and it
 | **Second chance** | When the board locks, the run doesn't end straight away: you can still use a power-up to get out |
 | **5 modes** | **Classic** 4×4 (endless), **Galaxy** 5×5 (endless, big chains), **Pocket** 3×3 (endless, hard), **Blitz** (90 s, merges add time), **Daily** (seeded board, same for everyone each day). Endless runs auto-save |
 | **Daily missions** | 3 new goals every day (e.g. "Forge a Pulsar", "Ignite Fever 3 times", "Score 1,500 in Blitz"), the same for everyone. Each one finished gives a power-up. Progress shows in the menu and under the logo |
-| **Themes** | 5 tile colour sets: **Cosmic** (default), **Diwali** (earn 3 badges), **Ocean** (finish 3 missions), **Arcade** (earn 6 badges, square pixel-style tiles), **Aurora** (forge the 2048 Star) |
-| **Badges** | 12 achievements (Ignition, Nova, Nebula, Starforged, Unstoppable, Mega merge, Fever pitch, Wild card, Speed demon, Big Bang, Pocket rocket, Mission ace) |
+| **Daily streak** | Play one run a day to build a streak. Each day in a row gives bonus power-ups on a 7-day track (+1, +1, +2, +2, +2, +3, +3), and day 7 also starts you with half a Fever meter. Miss a day and it starts again. Shown at the top of the menu |
+| **Stats** | A Stats screen in the menu: runs, days played, current and best streak, total merges and moves, Fevers, power-ups used, Wild fusions, best combo, missions, badges, highest tile, and best score and highest tile for each mode |
+| **Themes** | 8 tile colour sets: **Cosmic** (default), **Diwali** (earn 3 badges), **Ocean** (finish 3 missions), **Arcade** (earn 6 badges, square pixel-style tiles), **Holi** (play 3 days in a row, colourful powder background), **Monsoon** (1,000 merges in total, falling rain background), **Cricket Night** (ignite Fever 25 times in total, tiles with a ball seam), **Aurora** (forge the 2048 Star) |
+| **Badges** | 13 achievements (Ignition, Nova, Nebula, Starforged, Unstoppable, Mega merge, Fever pitch, Wild card, Speed demon, Big Bang, Pocket rocket, Mission ace, Seven skies) |
 | **Juice** | Particle bursts, shockwave rings, screen shake on big merges, floating score pop-ups, hype banners ("Comet!", "Triple!", "FEVER ×2"), live nebula background |
 | **Music & sound** | Built-in generated cosmic synth-pop that picks up when you reach 128 and during Fever. Merge notes rise in pitch with tile size and combo. Separate music and effects buttons. Phones also vibrate. Replace any sound with your own file (shopping list in `audio/README.md`) |
 
@@ -31,18 +33,19 @@ Once the game is hosted on a web address (for example GitHub Pages: repo **Setti
 - v1.1: generated music that speeds up during Fever, separate music and effects buttons, custom audio file slots
 - v1.2: Galaxy 5×5 and Pocket 3×3 boards, daily missions, 5 unlockable themes, 3 new badges, installable app (PWA, offline)
 - v1.3: real music (menu, game, Fever) and 8 sound effects, trimmed and balanced; fixed the "New best!" tag showing on every game over
+- v1.4: Stats screen, daily streak rewards, 3 new themes (Holi, Monsoon, Cricket Night), Seven skies badge
 
 ## Roadmap (next ideas)
 
 1. **Leaderboard** for the Daily board (needs a small backend)
 2. **Android app on Play Store**: wrap the page with Capacitor (or a Trusted Web Activity) and publish under Medhaneeka Games
-3. **Stats screen**: total merges, highest tile per mode, Fever count, streak of days played
-4. **Daily streak rewards**: play several days in a row for bonus power-ups
-5. **More themes**: Holi, monsoon, cricket night
+3. **Share card**: a picture of your end-of-run board and score to post on WhatsApp / Instagram
+4. **Weekly challenge**: one special rule each week (e.g. no Rewind, only 4s spawn, double Wilds)
+5. **Last 6 sound files** (swipe, bump, power-up, swap, rewind, tick): see `audio/README.md`
 
 ## Tech
 
 - Plain HTML + CSS + JavaScript in one file (`index.html`)
 - Tiles are DOM elements animated with CSS transforms. Background and particles are drawn on canvas
-- Progress, best scores, badges, missions, theme choice and the endless-run save live in the browser's localStorage
+- Progress, best scores, stats, streak, badges, missions, theme choice and the endless-run save live in the browser's localStorage
 - `manifest.webmanifest`, `sw.js` and the icons make it installable and playable offline
